@@ -49,10 +49,10 @@ const itinerary = [
       },
       {
         time: "12:00",
-        title: "🥩 牛たんの檸檬 有楽町店",
+        title: "🥩 Gyutan no Lemon Asakusa Branch",
         description: "Lunch｜牛舌 : P",
         links: [
-          { label: "牛たんの檸檬", url: "https://www.google.com/maps/search/?api=1&query=牛たんの檸檬+有楽町店" }
+          { label: "牛たんの檸檬", url: "https://maps.app.goo.gl/qAt9oKN8EEjAh6dy9" }
         ]
       },
       {
@@ -104,6 +104,10 @@ const itinerary = [
             alt: "長池親水公園",
             url: "https://maps.app.goo.gl/YbWbDd6HfstJ7pEZA"
           }
+        ],
+        links: [
+          { label: "大石公園", url: "https://maps.app.goo.gl/GWFsTEvc4hpjcrcV8" },
+          { label: "BRAND NEW DAY", url: "https://maps.app.goo.gl/8wzEaSibZLsaJVK79" }
         ]
       },
       { time: "12:00 —", 
@@ -146,11 +150,7 @@ const itinerary = [
       },
       {
         title: "🚌 河口湖・御殿場",
-        description: "接駁前往御殿場飯店",
-        links: [
-          { label: "大石公園", url: "https://maps.app.goo.gl/GWFsTEvc4hpjcrcV8" },
-          { label: "BRAND NEW DAY", url: "https://maps.app.goo.gl/8wzEaSibZLsaJVK79" }
-        ]
+        description: "接駁前往御殿場飯店"
       },
       {
         time: "Dinner",
@@ -204,7 +204,7 @@ const itinerary = [
         ]
       }
     ],
-
+    info: "<strong>御殿場站（箱根乙女站3號出口）</strong><br>09:05 元箱根線(5001)元箱根港<br>09:20 特急(5)箱根小田急山のホテル",
     hotel: "Toki resort Hakone Bettei",
     hotelNote: "箱根住宿",
     hotelMapUrl: "https://maps.app.goo.gl/7Vt5SHtFNdo4ra1C6"
