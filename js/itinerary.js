@@ -11,7 +11,10 @@ const itinerary = [
       {
         time: "14:25 — 18:30",
         title: "✈️ 台北 → 東京成田",
-        description: "TPE 第一航廈 → NRT 第一航廈"
+        description: "TPE 第一航廈 → NRT 第一航廈",
+        links: [
+          { label: "入境 QR", url: "assets/images/QR-JP.png" }
+        ]
       },
       {
         time: "抵達後・彈性安排",
@@ -73,7 +76,7 @@ const itinerary = [
           { label: "Alpen TOKYO", url: "https://maps.app.goo.gl/3gM6JdpGnwZCyFWt5" },
           { label: "🍣 Sushi", url: "https://maps.app.goo.gl/t3gXxpFhaxzkt3YU8" },
           { label: "Jack Ticket", url: "assets/jack-ticket.pdf" },
-          { label: "車票", url: "assets/images/Shinjuku-MtFuji.png" }
+          { label: "車票", url: "assets/images/QR-Shinjuku-MtFuji.png" }
         ]
       }
     ],
@@ -112,7 +115,11 @@ const itinerary = [
       },
       { time: "12:00 —", 
         title: "Fuji Marathon 加購商品", 
-        description: "攤位時間 : 12:00—19:00" 
+        description: "攤位時間 : 12:00—19:00\nPickup Number : E345",
+        links: [
+            {label: "攤位地點", url: "https://maps.app.goo.gl/hs9M3GzKzuyurEnw7"},
+            {label: "Pickup QR", url: "assets/images/QR-Pickup.png"}
+        ] 
       }
     ],
     info: "<strong>Fuji Marathon 攤位時間</strong><br>12/12（六）12:00～19:00<br>12/13（日）07:00～16:00",
