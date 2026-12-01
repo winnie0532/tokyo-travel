@@ -236,7 +236,7 @@ const itinerary = [
       },
       {
         title: "🗼回東京",
-        description: "逛街、晚餐",
+        description: "Bounce App｜行李寄放",
         links: [
           { label: "Tokyo Station", url: "https://maps.app.goo.gl/WjPMXrD6KRm8eeSn7" }
         ]
@@ -266,7 +266,7 @@ const itinerary = [
     image: "assets/images/tokyo.jpg", 
     imageAlt: "飛機與天空",
     events: [
-      { time: "8:30", 
+      { time: "8:30-11:50", 
         title: "✈️ 東京 → 台北", 
         description: "NRT 第三航廈 → TPE 第一航廈",
         links: [{ label: "成田機場官網", url: "https://www.narita-airport.jp/" }] }
