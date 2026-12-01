@@ -227,11 +227,10 @@ const itinerary = [
 
     events: [
       {
-        time: "Lunch",
-        title: "🍜 箱根湯本",
-        description: "溫泉街散步、午餐",
+        title: "早午餐",
+        description: "飯店退房｜行李寄放",
         links: [
-          { label: "附近午餐", url: "" }
+          { label: "Bakery & Table Hakone", url: "https://maps.app.goo.gl/fSPDqwfYYBxEzdFW8" }
         ]
       },
       {
@@ -239,6 +238,16 @@ const itinerary = [
         description: "Bounce App｜行李寄放",
         links: [
           { label: "Tokyo Station", url: "https://maps.app.goo.gl/WjPMXrD6KRm8eeSn7" }
+        ]
+      },
+      {
+        title: "🎄六本木",
+        description: "六本木之丘・芝公園聖誕市集\n跟著戶外的「けやき坂」指標",
+        links: [
+          { label: "六本木地圖", url: "assets/images/六本木.png" },
+          { label: "天橋｜櫸坂街道", url: "https://maps.app.goo.gl/8mdR8ivtQ2St7hDf8" },
+          { label: "平面街道", url: "https://maps.app.goo.gl/DmjaYyRoFZBuCqvDA" },
+          { label: "芝公園", url: "https://maps.app.goo.gl/5q65QmsbRWscatKr5" }
         ]
       },
       {
