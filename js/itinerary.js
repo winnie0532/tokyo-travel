@@ -187,8 +187,8 @@ const itinerary = [
     events: [
       {
         time: "09:05",
-        title: "御殿場站 → 箱根神社",
-        description: "(0920)御殿場站 → (1020)箱根小田急山のホテル",
+        title: "箱根へ行きましょう",
+        description: "9:05 御殿場站 → 10:05 元箱根港",
         links: [
           { label: "御殿場站（箱根乙女站3號出口）", url: "https://maps.app.goo.gl/MRoiesudPhHD6zUa7" },
           { label: "小田急高速巴士", url: "assets/小田急高速巴士.pdf" }
@@ -227,7 +227,7 @@ const itinerary = [
 
     events: [
       {
-        title: "早午餐",
+        title: "朝昼ごはん",
         description: "飯店退房｜行李寄放",
         links: [
           { label: "Bakery & Table Hakone", url: "https://maps.app.goo.gl/fSPDqwfYYBxEzdFW8" }
