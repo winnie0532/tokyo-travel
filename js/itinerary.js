@@ -13,7 +13,8 @@ const itinerary = [
         title: "✈️ 台北 → 東京成田",
         description: "TPE 第一航廈 → NRT 第一航廈",
         links: [
-          { label: "入境 QR", url: "assets/images/QR-JP.png" }
+          { label: "入境 QR", url: "assets/images/QR-JP.png" },
+          { label: "一航乘車處", url: "https://tyo-nrt.com/tw/busstop" }
         ]
       },
       {
@@ -27,7 +28,15 @@ const itinerary = [
 
       }
     ],
-
+    info: `<strong>Airport Bus</strong>
+      <table class="bus-table">
+      <thead><tr><th style="text-align:left">Operating Company</th><th>KEK</th><th>KOS</th><th>KEK</th><th>JR</th></tr></thead>
+      <tbody>
+      <tr><th style="text-align:left">T1 Bus Stop 7</th><td style="text-align:center">19:10</td><td style="text-align:center">19:20</td><td style="text-align:center">19:30</td><td style="text-align:center">19:40</td></tr>
+      <tr><th style="text-align:left">Tokyo Sta</th><td style="text-align:center">20:28</td><td style="text-align:center">20:38</td><td style="text-align:center">20:38</td><td style="text-align:center">20:48</td></tr>
+      <tr><th style="text-align:left">Ginza Sta</th><td style="text-align:center">20:41</td><td style="text-align:center">—</td><td style="text-align:center">20:51</td><td style="text-align:center">—</td></tr>
+      </tbody>
+      </table>`,
     hotel: "N+HOTEL",
     hotelNote: "東京住宿",
     hotelMapUrl: "https://maps.app.goo.gl/cTn4tRjMTTB4pNEAA"
@@ -254,14 +263,21 @@ const itinerary = [
         title: "🚆 前往機場飯店",
         description: "第二航廈 1 樓・25 號巴士站\n20:50、21:10、21:30、21:50、22:10",
         links: [
-          {
-            label: "成田東武飯店免費接駁車",
-            url: "https://www.jalan.net/yad312928/qa/0005408167.html"
-          }
+          {label: "東京駅（八重洲南口）", url: "https://maps.app.goo.gl/oDGu3WNLvwseGVLr5"},
+          {label: "機場巴士", url: "assets/airport-bus.pdf"},
+          {label: "成田東武飯店免費接駁車", url: "https://www.jalan.net/yad312928/qa/0005408167.html"},
         ]
       }
     ],
-
+    info: `<strong>Airport Bus</strong>
+      <table class="bus-table">
+        <thead><tr><th style="text-align:left"></th><th>JR</th><th>KEC</th></tr></thead>
+          <tbody>
+            <tr><th style="text-align:left">東京駅 八重洲南口 </th><td style="text-align:center">19:20</td><td style="text-align:center">19:30</td></tr>
+            <tr><th style="text-align:left">成田3航</th><td style="text-align:center">20:22</td><td style="text-align:center">20:32</td></tr>
+            <tr><th style="text-align:left">成田2航</th><td style="text-align:center">20:25</td><td style="text-align:center">20:35</td></tr>
+          </tbody>
+      </table>`,
     hotel: "成田東武機場飯店",
     hotelNote: "成田機場住宿",
     hotelMapUrl: "https://maps.app.goo.gl/grtRizaUDtLrJ6ko9"
