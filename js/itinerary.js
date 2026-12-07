@@ -14,7 +14,7 @@ const itinerary = [
         description: "TPE 第一航廈 → NRT 第一航廈",
         links: [
           { label: "Winnie 入境QR", url: "assets/images/QR-Winnie.png" },
-          { label: "Jack 入境QR", url: "assets/images/QR-Jack.png" },
+          { label: "Jack 入境QR", url: "assets/images/QR-Jack.jpg" },
           { label: "一航乘車處", url: "https://tyo-nrt.com/tw/busstop" }
         ]
       },
