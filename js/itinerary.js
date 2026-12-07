@@ -206,7 +206,7 @@ const itinerary = [
       },
       {
         title: "♨️元箱根",
-        description: "和平鳥居·箱根神社·成川美術館",
+        description: "和平鳥居·箱根神社·成川美術館\nLAWSON ",
         images: [
           {
             src: "assets/images/hakone-shrine.jpg",
