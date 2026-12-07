@@ -80,7 +80,7 @@ const itinerary = [
       {
         time: "Dinner",
         title: "Shinjuku Station",
-        description: "Alpen TOKYO 領物資\n(1383)🚆新宿 → 河口湖站 19:45 - 21:40",
+        description: "Alpen TOKYO 領物資\n新宿高速巴士總站4樓(JR新南口直通)\n(1383)🚆新宿 → 河口湖站 19:45 - 21:40",
         links: [
           { label: "新宿(南口)", url: "https://maps.app.goo.gl/AqHEaeF1pevGTu7M7" },
           { label: "Alpen TOKYO", url: "https://maps.app.goo.gl/3gM6JdpGnwZCyFWt5" },
