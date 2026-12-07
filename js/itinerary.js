@@ -13,7 +13,8 @@ const itinerary = [
         title: "✈️ 台北 → 東京成田",
         description: "TPE 第一航廈 → NRT 第一航廈",
         links: [
-          { label: "入境 QR", url: "assets/images/QR-JP.png" },
+          { label: "Winnie 入境QR", url: "assets/images/QR-Winnie.png" },
+          { label: "Jack 入境QR", url: "assets/images/QR-Jack.png" },
           { label: "一航乘車處", url: "https://tyo-nrt.com/tw/busstop" }
         ]
       },
@@ -230,7 +231,7 @@ const itinerary = [
     date: "12.15",
     tab: "12/15 · 箱根",
     weekday: "TUE · DAY 06",
-    theme: "箱根湯本・東京",
+    theme: "箱根・東京",
     image: "assets/images/hakone.jpg",
     imageAlt: "橫濱城市風景",
 
