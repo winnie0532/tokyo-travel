@@ -153,7 +153,9 @@ const itinerary = [
         description: "Fujikyu Travel｜領物資\n大型行李寄放帳篷｜收費500日圓",
         links: [
           { label: "Fujikyu Travel", url: "https://maps.app.goo.gl/WfPUw3eGuMHxGDx28" },
-          { label: "船津濱停車場", url: "https://maps.app.goo.gl/eG62wpofyHeFf2EEA" }
+          { label: "Baggage Storage", url: "assets/images/Baggage-Storage.png" },
+          { label: "🧳Map", url: "https://maps.app.goo.gl/vo9ewtDyZ2yZ4wtQ7" },
+          { label: "Official Map", url: "https://www.google.com/maps/d/u/0/viewer?mid=12E1VSHKzA2tl3l7p1JOP7NOA2ikgzug&ll=35.50366664294798%2C138.76844604920615&z=19" },
         ]
       },
       {
