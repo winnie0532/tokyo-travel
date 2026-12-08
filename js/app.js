@@ -140,6 +140,46 @@ function renderDay(day, index) {
     section.append(info);
   }
 
+  if (day.shopping) {
+    const shopping = document.createElement("div");
+    shopping.className = "shopping-section";
+
+    const button = document.createElement("button");
+    button.className = "shopping-toggle";
+    button.textContent = `🛍️ ${day.shopping.title} (${day.shopping.items.length})`;
+
+    const content = document.createElement("div");
+    content.className = "shopping-content";
+    content.hidden = true;
+
+    day.shopping.items.forEach(item => {
+      const card = document.createElement("div");
+      card.className = "shopping-item";
+
+      const image = document.createElement("img");
+      image.src = item.image;
+      image.alt = item.name;
+      image.loading = "lazy";
+
+      const name = document.createElement("p");
+      name.textContent = item.name;
+
+      const description = document.createElement("p");
+      description.className = "shopping-description";
+      description.textContent = item.description || "";
+
+      card.append(image, name, description);
+      content.append(card);
+    });
+
+    button.addEventListener("click", () => {
+      content.hidden = !content.hidden;
+    });
+
+    shopping.append(button, content);
+    section.append(shopping);
+  }
+
   if (day.hotel) {
     const stayTitle = document.createElement("h2");
     stayTitle.className = "section-title";

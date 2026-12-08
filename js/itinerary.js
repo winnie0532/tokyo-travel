@@ -257,7 +257,7 @@ const itinerary = [
         description: "六本木之丘・芝公園聖誕市集\n跟著戶外的「けやき坂」指標",
         links: [
           { label: "六本木地圖", url: "assets/images/六本木.png" },
-          { label: "天橋｜櫸坂街道", url: "https://maps.app.goo.gl/8mdR8ivtQ2St7hDf8" },
+          { label: "天橋｜櫸坂街道", url: "https://www.instagram.com/reel/DgXIsgCshgX/?hvrq=OW03MWt2c2Q0aWs0" },
           { label: "平面街道", url: "https://maps.app.goo.gl/DmjaYyRoFZBuCqvDA" },
           { label: "芝公園", url: "https://maps.app.goo.gl/5q65QmsbRWscatKr5" }
         ]
@@ -297,8 +297,16 @@ const itinerary = [
       { time: "8:30-11:50", 
         title: "✈️ 東京 → 台北", 
         description: "NRT 第三航廈 → TPE 第一航廈",
-        links: [{ label: "成田機場官網", url: "https://www.narita-airport.jp/" }] }
+      }
     ],
-    info: "<strong>機場接駁往第二航廈 | 6:30、7:00</strong><br> "
+    info: "<strong>機場接駁往第二航廈 | 6:30、7:00</strong><br> ",
+    shopping: {
+      title: "Tokyo Shopping List",
+      items: [
+        { image: "assets/images/whisky.png", name: "駒ヶ岳", description: "Mars Single Malt KOMAGATAKE 45%" },
+        { image: "assets/images/UQ.png", name: "UQ亨利領發熱衣", description: "(491270) L" },
+        { image: "assets/images/711.jpeg", name: "7-11", description: "餅乾" },
+      ]
+    }
   }
 ];
